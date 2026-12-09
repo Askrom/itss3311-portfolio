@@ -1,6 +1,7 @@
 # itss3300-portfolio
 
 1. Student Grade Book: Built a Python grade book using dictionaries and list processing to look up or add students and generate reports with averages, highest scores, above-average counts, and sorted scores.
+![Student Grade Book Output](Student%20gradebook.png)
 
 2. Hero Builder: Developed a Python RPG toolkit demonstrating reusable functions and default parameters through three menu options: hero creation, randomized damage rolls, and XP-based leveling.
 
