@@ -1,1 +1,9 @@
 # itss3300-portfolio
+
+1. Student Grade Book Lookup: Built a Python grade book using dictionaries and list processing to look up or add students and generate reports with averages, highest scores, above-average counts, and sorted scores.
+
+2. Hero Builder Toolkit: Developed a Python RPG toolkit demonstrating reusable functions and default parameters through three menu options: hero creation, randomized damage rolls, and XP-based leveling.
+
+3. Hero Builder Part 3: Enhanced a Python battle simulator with input validation, exception handling, and automated assert tests covering zero rounds, negative damage, and exact-XP leveling, plus recovery from missing or damaged save files.
+
+4. Create my own Adventure: Built “Flee the Cursed Manor” a Python text adventure demonstrating dictionary based story navigation, reusable functions, and input validation through story scenes, three distinct endings, and a replay feature.
