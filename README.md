@@ -7,3 +7,5 @@
 3. Hero Builder Part 3: Enhanced a Python battle simulator with input validation, exception handling, and automated assert tests covering zero rounds, negative damage, and exact-XP leveling, plus recovery from missing or damaged save files.
 
 4. Create my own Adventure: Built “Flee the Cursed Manor” a Python text adventure demonstrating dictionary based story navigation, reusable functions, and input validation through story scenes, three distinct endings, and a replay feature.
+
+Tkinter to-do list app surprised me the most because of how the program waits for me to interact with it instead of simply running from top to bottom. I found it interesting that each button can trigger a different function and immediately change what appears on the screen.
