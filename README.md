@@ -1,4 +1,4 @@
-# itss3300-portfolio
+# itss3311-portfolio
 
 1. Student Grade Book: Built a Python grade book using dictionaries and list processing to look up or add students and generate reports with averages, highest scores, above-average counts, and sorted scores.
 
