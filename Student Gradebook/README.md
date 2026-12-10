@@ -1,4 +1,4 @@
-# Assignment 4: Student Grade Book Lookup
+Student Grade Book
 
 ## What It Does
 This Python program stores student names and their test scores in a dictionary. When run, it prompts the user for a student's name:
