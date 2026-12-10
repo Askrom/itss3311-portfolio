@@ -1,4 +1,4 @@
-# Assignment 7: Hero Builder Part 3
+Hero Builder Part 3
 
 ## What It Does
 This Python program expands the Hero Builder by adding input checks and error 
