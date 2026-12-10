@@ -1,4 +1,4 @@
-# Assignment 5: Hero Builder
+Hero Builder
 
 ## What It Does
 This Python program lets users create and customize a character/hero by selecting
