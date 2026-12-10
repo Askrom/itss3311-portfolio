@@ -1,4 +1,4 @@
-# Final Project: Flee The Cursed Manor
+Flee The Cursed Manor
 
 ## What It Does
 This is a text-based adventure game where players explore rooms, collect items, and 
